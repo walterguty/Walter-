@@ -39,6 +39,15 @@ real code, tooling, and conventions exist.
 
 ## Notes for AI assistants
 
+- Verify the "empty repository" claim before trusting it — run `git log --oneline` and list
+  the working tree. If source code, config, or tooling has since been added, this file is
+  stale: fill in every section above from what you actually find, and remove this bullet's
+  warning once the file reflects real content.
+- When the first real code lands, populate the sections above in this order: tech stack (from
+  manifest files like `package.json`, `pyproject.toml`, `go.mod`, etc.), repository structure
+  (top-level directories and their purpose), development workflow (install/run/test/lint/build
+  commands, taken from those manifests or CI config), then conventions (lint/format config,
+  commit style seen in `git log`, branching pattern).
 - Update this file as the codebase grows — keep it in sync with actual structure and tooling
   rather than letting it drift.
 - Prefer editing this file's placeholder sections over adding a second docs file.
